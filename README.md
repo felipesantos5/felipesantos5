@@ -40,7 +40,7 @@ I design and ship LLM systems that run in production: agents, RAG pipelines and 
   <img src="assets/heading-experience-light.svg" alt="Experience">
 </picture>
 
-**Mid-Level Full Stack Developer, Avanti**<br>
+**Senior Full Stack Developer, Avanti**<br>
 <sub>Oct 2026 – Present</sub><br>
 Building a multi-agent system that turns a store brief into a VTEX FastStore storefront, checked by automated quality gates. I also wrote the team's AI-assisted development guidelines, which cut implementation effort by up to 50%, and run technical meetings in English with international clients.
 
