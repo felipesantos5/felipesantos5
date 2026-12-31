@@ -75,6 +75,5 @@ Worked on 15+ e-commerce projects, including Lindt, Skechers, Karsten and Marisa
 <p align="center">
   <a href="https://www.fasterchat.com.br"><img src="assets/project-fasterchat.svg" width="420" alt="FasterChat: AI agents for WhatsApp with RAG, tool calling, LLM evals and handoff to a human. Next.js, Express, PostgreSQL, pgvector, BullMQ."></a>
   <a href="https://www.snappcheckout.com/"><img src="assets/project-snappcheckout.svg" width="420" alt="SnappCheckout: checkout with $10M+ in sales. Sellers run it from Claude or ChatGPT through its MCP server. React, Node.js, MongoDB, MCP, Claude API."></a>
-  <a href="https://governa360.com.br"><img src="assets/project-governa360.svg" width="420" alt="Governa360: platform for elected officials to manage citizen requests, public works and budget. Next.js, FastAPI, GraphQL, PostgreSQL."></a>
   <a href="https://comprar.barbeariagendamento.com.br/"><img src="assets/project-barbeariagendamento.svg" width="420" alt="BarbeariAgendamento: booking and finance for barbershops, used by 500+ people every week. React, Node.js, MongoDB, Redis."></a>
 </p>
