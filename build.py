@@ -210,16 +210,13 @@ system("ai-system-mobile.svg", 390, 596, [
     (20, 212, 350, 68, *RAG), (20, 308, 350, 68, *MCP), (20, 404, 350, 68, *MODELS),
     (20, 500, 350, 76, "Evals and observability", ["Golden test sets, LLM-as-judge,", "traces, cost per model"]),
 ], [f"M195 {y}V{y + 28}" for y in (88, 184, 280, 376, 472)])
-card("fasterchat", "fasterchat/fluxo-light.webp", "FasterChat",
+card("fasterchat", "fasterchat/dashboard.webp", "FasterChat",
      ["AI agents for WhatsApp with RAG, tool calling,", "LLM evals and handoff to a human."],
      "Next.js, Express, PostgreSQL, pgvector, BullMQ")
-card("snappcheckout", "snapp/dashboard-light.webp", "SnappCheckout",
+card("snappcheckout", "snapp/dashboard.webp", "SnappCheckout",
      ["Checkout with $10M+ in sales. Sellers run it", "from Claude or ChatGPT through its MCP server."],
      "React, Node.js, MongoDB, MCP, Claude API")
-card("governa360", "governa360/dashboard.webp", "Governa360",
-     ["Platform for elected officials to manage", "citizen requests, public works and budget."],
-     "Next.js, FastAPI, GraphQL, PostgreSQL")
-card("barbeariagendamento", "barbearia/dashboard.webp", "BarbeariAgendamento",
+card("barbeariagendamento", "barbearia/agenda-equipe.webp", "BarbeariAgendamento",
      ["Booking and finance for barbershops, used", "by 500+ people every week."],
      "React, Node.js, MongoDB, Redis")
 stack("stack.svg", 846, 46, 28, 168, 28, 28, 16)
